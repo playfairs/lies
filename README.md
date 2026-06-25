@@ -4,13 +4,6 @@ LIES is a systems programming language designed for native applications, utiliti
 
 This repository contains the initial compiler bootstrap and the language specification.
 
-## Project layout
-
-- `src/compiler/` — compiler frontend and initial parser implementation
-- `docs/` — language design and RFC documentation
-- `tests/` — integration and unit tests for the compiler bootstrap
-- `examples/` — example LIES source files and patterns
-
 ## Getting started
 
 ```bash
